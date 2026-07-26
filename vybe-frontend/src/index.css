@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+@theme {
+  --color-vybe-pink: #FF1F8E;
+  --color-vybe-yellow: #FFD400;
+  --color-vybe-cream: #FFF8F5;
+  --color-vybe-lavender: #F5F0FF;
+}
